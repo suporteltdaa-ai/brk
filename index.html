@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ambiente de Homologação</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#071b45,#123d85);font:16px/1.5 Arial,sans-serif;color:#101828}.shell{width:min(820px,100%);background:#fff;border-radius:24px;padding:40px;box-shadow:0 28px 80px rgba(0,0,0,.28)}.tag{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff2cc;color:#8a4b00;font-weight:800;font-size:13px;letter-spacing:.06em}.logo{width:170px;margin:24px 0 10px}h1{margin:0;font-size:36px;color:#110043}p{color:#5b6577}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}.card{display:block;padding:24px;border:1px solid #e4e8ef;border-radius:16px;text-decoration:none;color:#110043;box-shadow:0 6px 18px rgba(17,0,67,.06);transition:.18s}.card:hover{transform:translateY(-2px);border-color:#1769d2}.card strong{display:block;font-size:20px;margin-bottom:7px}.card span{color:#667085}.notice{margin-top:28px;padding:14px 16px;border-radius:12px;background:#f2f7ff;color:#29466f;font-size:14px}@media(max-width:650px){.shell{padding:26px}.grid{grid-template-columns:1fr}h1{font-size:29px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <span class="tag">HOMOLOGAÇÃO LOCAL</span>
+    <img class="logo" src="/assets/brk-logo-original.svg" alt="Minha BRK">
+    <h1>Ambiente de validação</h1>
+    <p>Escolha uma área. Todos os registros são sintéticos e nenhum pagamento real é processado.</p>
+    <div class="grid">
+      <a class="card" href="/brk/74TA.html"><strong>Jornada do cliente</strong><span>Consulta, faturas fictícias e QR não pagável.</span></a>
+      <a class="card" href="/admin/"><strong>Painel administrativo</strong><span>Indicadores, usuários, pagamentos, configuração sandbox e auditoria.</span></a>
+    </div>
+    <div class="notice">Este projeto foi preparado para execução em <strong>localhost</strong>. Não contém integração bancária, chave Pix real nem autenticação de produção.</div>
+  </main>
+</body>
+</html>
